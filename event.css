@@ -24,7 +24,8 @@ section h4{
 }
 .carousel-image{
     width: 100%;
-    height: 50%;
+    height: 300px;
+    object-fit:contain;
     display: none;
 }
 .carousel-image.active{
